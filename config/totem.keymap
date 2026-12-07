@@ -103,6 +103,13 @@
             timeout-ms = <30>;
             layers = <2 4 3 5>;
         };
+
+        caps_word {
+            bindings = <&caps_word>;
+            key-positions = <20 31>;
+            timeout-ms = <50>;
+            layers = <0 1>;
+        };
     };
 
     macros {
@@ -352,43 +359,43 @@
 
             akt_bu {
                 trigger-keys = <B>;
-                max-prior-idle-ms = <1000>;
+                max-prior-idle-ms = <2000>;
                 bindings = <&kp U>;
             };
 
             akt_hy {
                 trigger-keys = <H>;
-                max-prior-idle-ms = <1000>;
+                max-prior-idle-ms = <2000>;
                 bindings = <&kp Y>;
             };
 
             akt_rl {
                 trigger-keys = <R>;
-                max-prior-idle-ms = <1000>;
+                max-prior-idle-ms = <2000>;
                 bindings = <&kp L>;
             };
 
             akt_yDOT {
                 trigger-keys = <Y>;
-                max-prior-idle-ms = <1000>;
+                max-prior-idle-ms = <2000>;
                 bindings = <&kp DOT>;
             };
 
             akt_ay {
                 trigger-keys = <A>;
-                max-prior-idle-ms = <1000>;
+                max-prior-idle-ms = <2000>;
                 bindings = <&kp Y>;
             };
 
             akt_kn {
                 trigger-keys = <K>;
-                max-prior-idle-ms = <1000>;
+                max-prior-idle-ms = <2000>;
                 bindings = <&kp N>;
             };
 
             akt_nk {
                 trigger-keys = <N>;
-                max-prior-idle-ms = <1000>;
+                max-prior-idle-ms = <2000>;
                 bindings = <&kp K>;
             };
         };
@@ -439,7 +446,7 @@
             bindings = <
              &kp V                 &kp D  &kp L                            &kp W      &kp G      &kp COMMA  &kp F  &adaptive_u        &adaptive_o  &adaptive_y
              &kp S                 &kp T  &kp R                            &magic     &kp M      &kp B      &kp N  &adaptive_i        &kp A        &kp H
-&Shift_CAPS  &Left_ALT LEFT_ALT Q  &kp J  &kp X                            &kp C      &kp SQT    &kp K      &kp P  &kp DOT            &kp SEMI     &Right_ALT RIGHT_ALT Z  &sk RIGHT_SHIFT
+&sk LEFT_SHIFT  &Left_ALT LEFT_ALT Q  &kp J  &kp X                            &kp C      &kp SQT    &kp K      &kp P  &kp DOT            &kp SEMI     &Right_ALT RIGHT_ALT Z  &sk RIGHT_SHIFT
                                           &Backspace_Shortuct 0 BACKSPACE  &kp SPACE  &MOV       &sl 9      &kp E  &kp LC(BACKSPACE)
             >;
         };
@@ -449,7 +456,7 @@
             bindings = <
              &kp V                 &kp D  &kp L                                &kp W      &kp G      &kp COMMA  &kp F  &adaptive_u        &adaptive_o  &adaptive_y
              &kp S                 &kp T  &kp R                                &magic     &kp M      &kp B      &kp N  &adaptive_i        &kp A        &kp H
-&Shift_CAPS  &Left_ALT LEFT_ALT Q  &kp J  &kp X                                &kp C      &kp SQT    &kp K      &kp P  &kp DOT            &kp SEMI     &Right_ALT RIGHT_ALT Z  &sk RIGHT_SHIFT
+&sk LEFT_SHIFT  &Left_ALT LEFT_ALT Q  &kp J  &kp X                                &kp C      &kp SQT    &kp K      &kp P  &kp DOT            &kp SEMI     &Right_ALT RIGHT_ALT Z  &sk RIGHT_SHIFT
                                           &MAC_Backspace_Shortcut 0 BACKSPACE  &kp SPACE  &MOV       &sl 9      &kp E  &kp LA(BACKSPACE)
             >;
         };
@@ -528,7 +535,7 @@
             bindings = <
         &kp GRAVE          &kp AT_SIGN        &kp HASH         &kp EXCLAMATION       &kp TILDE         &kp AMPERSAND  &kp QUESTION      &kp FSLH        &kp DOLLAR  &kp CARET
         &kp PERCENT        &kp LEFT_BRACKET   &kp LEFT_BRACE   &kp LEFT_PARENTHESIS  &kp UNDERSCORE    &kp EQUAL      &kp ASTERISK      &adaptive_rpar  &kp PLUS    &kp MINUS
-&trans  &kp DOUBLE_QUOTES  &kp RIGHT_BRACKET  &kp RIGHT_BRACE  &kp LGUI              &none             &kp LESS_THAN  &kp GREATER_THAN  &kp BSLH        &kp COLON   &none      &kp PIPE
+&trans  &kp DOUBLE_QUOTES  &kp RIGHT_BRACKET  &kp RIGHT_BRACE  &kp LGUI              &none             &kp LESS_THAN  &kp GREATER_THAN  &kp BSLH        &kp COLON   &kp RGUI   &kp PIPE
                                               &trans           &trans                &trans            &trans         &trans            &trans
             >;
         };
@@ -636,17 +643,7 @@
             then-layer = <10>;
         };
 
-        num2 {
-            if-layers = <8 9>;
-            then-layer = <10>;
-        };
-
         mov_game {
-            if-layers = <16 9>;
-            then-layer = <17>;
-        };
-
-        move2_game {
             if-layers = <16 9>;
             then-layer = <17>;
         };
