@@ -114,8 +114,8 @@
         numword {
             bindings = <&num_word 10>;
             key-positions = <34 35>;
-            timeout-ms = <40>;
-            layers = <0 1>;
+            timeout-ms = <60>;
+            layers = <0 1 10>;
         };
     };
 
@@ -654,11 +654,6 @@
 
     conditional_layers {
         compatible = "zmk,conditional-layers";
-
-        num {
-            if-layers = <8 9>;
-            then-layer = <10>;
-        };
 
         mov_game {
             if-layers = <16 7>;
