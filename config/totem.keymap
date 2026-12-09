@@ -444,20 +444,20 @@
         sunstone_code {
             label = "Base";
             bindings = <
-             &kp V                 &kp D  &kp L                            &kp W      &kp G      &kp COMMA  &kp F  &adaptive_u        &adaptive_o  &adaptive_y
-             &kp S                 &kp T  &kp R                            &magic     &kp M      &kp B      &kp N  &adaptive_i        &kp A        &kp H
+                &kp V                 &kp D  &kp L                            &kp W      &kp G      &kp COMMA  &kp F  &adaptive_u        &adaptive_o  &adaptive_y
+                &kp S                 &kp T  &kp R                            &magic     &kp M      &kp B      &kp N  &adaptive_i        &kp A        &kp H
 &sk LEFT_SHIFT  &Left_ALT LEFT_ALT Q  &kp J  &kp X                            &kp C      &kp SQT    &kp K      &kp P  &kp DOT            &kp SEMI     &Right_ALT RIGHT_ALT Z  &sk RIGHT_SHIFT
-                                          &Backspace_Shortuct 0 BACKSPACE  &kp SPACE  &MOV       &sl 9      &kp E  &kp LC(BACKSPACE)
+                                             &Backspace_Shortuct 0 BACKSPACE  &kp SPACE  &MOV       &sl 9      &kp E  &kp LC(BACKSPACE)
             >;
         };
 
         BaseMac {
             label = "Mac";
             bindings = <
-             &kp V                 &kp D  &kp L                                &kp W      &kp G      &kp COMMA  &kp F  &adaptive_u        &adaptive_o  &adaptive_y
-             &kp S                 &kp T  &kp R                                &magic     &kp M      &kp B      &kp N  &adaptive_i        &kp A        &kp H
+                &kp V                 &kp D  &kp L                                &kp W      &kp G      &kp COMMA  &kp F  &adaptive_u        &adaptive_o  &adaptive_y
+                &kp S                 &kp T  &kp R                                &magic     &kp M      &kp B      &kp N  &adaptive_i        &kp A        &kp H
 &sk LEFT_SHIFT  &Left_ALT LEFT_ALT Q  &kp J  &kp X                                &kp C      &kp SQT    &kp K      &kp P  &kp DOT            &kp SEMI     &Right_ALT RIGHT_ALT Z  &sk RIGHT_SHIFT
-                                          &MAC_Backspace_Shortcut 0 BACKSPACE  &kp SPACE  &MOV       &sl 9      &kp E  &kp LA(BACKSPACE)
+                                             &MAC_Backspace_Shortcut 0 BACKSPACE  &kp SPACE  &MOV       &sl 9      &kp E  &kp LA(BACKSPACE)
             >;
         };
 
@@ -494,10 +494,10 @@
         Minecraft {
             label = "Minecraft_Layer";
             bindings = <
-                &kp T      &kp Q  &kp X      &kp E   &kp R        &kp Y            &kp U      &kp I         &kp O    &kp P
-                &kp LSHFT  &kp A  &kp W      &kp D   &kp F        &kp H            &kp J      &kp K         &kp L    &kp SEMI
-&mt LEFT_ALT G  &kp B      &kp Z  &kp S      &kp C   &kp V        &kp N            &kp M      &kp COMMA     &kp DOT  &kp FSLH  &kp BACKSPACE
-                                  &kp LCTRL  &mo 16  &kp SPACE    &kp RIGHT_SHIFT  &mov_game  &kp LEFT_GUI
+       &kp T           &kp Q  &kp X      &kp E   &kp R        &kp Y            &kp U      &kp I         &kp O    &kp P
+       &kp LSHFT       &kp A  &kp W      &kp D   &kp F        &kp H            &kp J      &kp K         &kp L    &kp SEMI
+&kp G  &mt LEFT_ALT B  &kp Z  &kp S      &kp C   &kp V        &kp N            &kp M      &kp COMMA     &kp DOT  &kp FSLH  &kp BACKSPACE
+                              &kp LCTRL  &mo 16  &kp SPACE    &kp RIGHT_SHIFT  &mov_game  &kp LEFT_GUI
             >;
         };
 
