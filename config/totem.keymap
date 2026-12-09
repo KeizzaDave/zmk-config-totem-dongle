@@ -52,21 +52,21 @@
             timeout-ms = <30>;
             key-positions = <2 1>;
             bindings = <&kp ESC>;
-            layers = <2 13 8 0 13 3 4 6 1 5>;
+            layers = <2 13 8 0 10 3 4 6 1 5>;
         };
 
         enter {
             bindings = <&kp ENTER>;
             key-positions = <16 17 18>;
             timeout-ms = <30>;
-            layers = <2 13 8 0 13 3 4 6 1 5>;
+            layers = <2 13 8 0 10 3 4 6 1 5>;
         };
 
         tab {
             bindings = <&kp TAB>;
             key-positions = <13 12>;
             timeout-ms = <30>;
-            layers = <13 8 0 13 6 1>;
+            layers = <13 8 0 10 6 1>;
         };
 
         option {
@@ -110,6 +110,13 @@
             timeout-ms = <50>;
             layers = <0 1>;
         };
+
+        numword {
+            bindings = <&num_word 10>;
+            key-positions = <34 35>;
+            timeout-ms = <40>;
+            layers = <0 1>;
+        };
     };
 
     macros {
@@ -146,10 +153,10 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_press>,
-                <&kp LEFT_ALT &mo 7>,
+                <&kp LGUI &mo 7>,
                 <&macro_pause_for_release>,
                 <&macro_release>,
-                <&mo 7 &kp LEFT_ALT>;
+                <&mo 7 &kp LGUI>;
 
             label = "MAC_SHORTCUT";
         };
@@ -261,7 +268,7 @@
 
             akt_u {
                 trigger-keys = <U>;
-                max-prior-idle-ms = <1000>;
+                max-prior-idle-ms = <500>;
                 bindings = <&kp I>;
             };
         };
@@ -278,7 +285,7 @@
 
             akt_u {
                 trigger-keys = <U>;
-                max-prior-idle-ms = <1000>;
+                max-prior-idle-ms = <500>;
                 bindings = <&kp O>;
             };
         };
@@ -295,7 +302,7 @@
 
             akt_e {
                 trigger-keys = <E>;
-                max-prior-idle-ms = <1000>;
+                max-prior-idle-ms = <500>;
                 bindings = <&kp U>;
             };
         };
@@ -312,7 +319,7 @@
 
             akt_e {
                 trigger-keys = <E>;
-                max-prior-idle-ms = <1000>;
+                max-prior-idle-ms = <500>;
                 bindings = <&kp Y>;
             };
         };
@@ -434,6 +441,14 @@
             require-prior-idle-ms = <125>;
             retro-tap;
         };
+
+        num_word: num_word {
+            compatible = "zmk,behavior-auto-layer";
+            #binding-cells = <1>;
+            continue-list = <BSPC DEL DOT COMMA PLUS MINUS STAR FSLH EQUAL UNDERSCORE COLON>;
+            ignore-numbers;
+            ignore-modifiers;
+        };
     };
 
     keymap {
@@ -526,7 +541,7 @@
         &mkp RCLK       &msc SCRL_DOWN  &msc SCRL_UP  &mkp LCLK        &mkp MB3          &kp PRINTSCREEN  &kp HOME        &kp DEL       &kp END        &kp INSERT
         &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT  &kp BSPC          &kp BSPC         &kp LEFT_ARROW  &kp UP_ARROW  &kp DOWN       &kp RIGHT
 &trans  &sk LEFT_SHIFT  &kp LEFT_ALT    &kp LCTRL     &kp LGUI         &kp SCROLLLOCK    &kp F11          &kp RGUI        &kp RCTRL     &kp RIGHT_ALT  &sk RIGHT_SHIFT  &trans
-                                        &trans        &trans           &trans            &trans           &trans          &trans
+                                        &trans        &trans           &trans            &trans           &mo 18          &trans
             >;
         };
 
@@ -541,11 +556,12 @@
         };
 
         Num_Progam {
+            label = "NUM";
             bindings = <
-        &none   &none   &none   &none   &none     &kp COMMA  &none   &none       &none   &kp COMMA
-        &kp N1  &kp N2  &kp N3  &kp N4  &kp N5    &kp N6     &kp N7  &kp N8      &kp N9  &kp N0
-&trans  &none   &none   &none   &none   &none     &none      &none   &kp PERIOD  &none   &kp PERIOD  &trans
-                        &trans  &trans  &mo 8     &sl 9      &trans  &trans
+                    &trans  &trans  &trans  &trans  &trans    &kp COMMA  &kp N7  &kp N8  &kp N9  &kp UNDERSCORE
+                    &trans  &trans  &trans  &trans  &trans    &kp MINUS  &kp N4  &kp N5  &kp N6  &kp COLON
+            &trans  &trans  &trans  &trans  &trans  &trans    &kp DOT    &kp N1  &kp N2  &kp N3  &kp FSLH        &trans
+                                    &trans  &trans  &trans    &trans     &kp N0  &trans
             >;
         };
 
@@ -581,10 +597,10 @@
         Option {
             label = "OPT";
             bindings = <
-         &tog 5       &tog 4       &tog 3          &tog 2             &tog 0                  &tog 0         &tog 2             &tog 3        &tog 4       &tog 5
+         &tog 5       &tog 4       &tog 3          &tog 2             &to 0                   &to 0          &tog 2             &tog 3        &tog 4       &tog 5
          &tog 6       &none        &bapp           &kp C_VOLUME_UP    &kp C_BRIGHTNESS_INC    &kp C_BRI_UP   &kp C_VOLUME_UP    &bapp         &none        &tog 6
-&tog 19  &kp C_POWER  &kp C_SLEEP  &tog 1          &kp C_VOLUME_DOWN  &kp C_BRIGHTNESS_DEC    &kp C_BRI_DEC  &kp C_VOLUME_DOWN  &tog 1        &kp C_SLEEP  &kp C_POWER  &tog 19
-                                   &kp C_PREVIOUS  &kp C_PLAY_PAUSE   &kp C_NEXT              &out OUT_USB   &kp C_MUTE         &out OUT_USB
+&tog 19  &none        &kp C_SLEEP  &tog 1          &kp C_VOLUME_DOWN  &kp C_BRIGHTNESS_DEC    &kp C_BRI_DEC  &kp C_VOLUME_DOWN  &tog 1        &kp C_SLEEP  &none        &tog 19
+                                   &kp C_PREVIOUS  &kp C_PLAY_PAUSE   &kp C_NEXT              &out OUT_BLE   &kp C_MUTE         &out OUT_USB
             >;
         };
 
@@ -616,12 +632,13 @@
             >;
         };
 
-        Number {
+        FN {
+            label = "FN";
             bindings = <
-        &none  &none  &none   &none   &none     &none   &kp N7  &kp N8  &kp N9  &none
-        &none  &none  &none   &none   &none     &none   &kp N4  &kp N5  &kp N6  &none
-&trans  &none  &none  &none   &none   &none     &none   &kp N1  &kp N2  &kp N3  &none  &trans
-                      &trans  &trans  &trans    &trans  &kp N0  &trans
+                    &trans  &trans  &trans  &trans  &trans    &kp F12  &kp F7  &kp F8  &kp F9  &none
+                    &trans  &trans  &trans  &trans  &trans    &kp F11  &kp F4  &kp F5  &kp F6  &none
+            &trans  &trans  &trans  &trans  &trans  &trans    &kp F10  &kp F1  &kp F2  &kp F3  &none  &trans
+                                    &trans  &trans  &trans    &trans   &trans  &trans
             >;
         };
 
@@ -644,7 +661,7 @@
         };
 
         mov_game {
-            if-layers = <16 9>;
+            if-layers = <16 7>;
             then-layer = <17>;
         };
     };
