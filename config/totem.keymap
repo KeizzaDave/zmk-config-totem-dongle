@@ -445,7 +445,7 @@
         num_word: num_word {
             compatible = "zmk,behavior-auto-layer";
             #binding-cells = <1>;
-            continue-list = <BSPC DEL DOT COMMA PLUS MINUS STAR FSLH EQUAL UNDERSCORE COLON PERCENT>;
+            continue-list = <BSPC DEL DOT COMMA KP_PLUS PLUS MINUS STAR FSLH EQUAL UNDERSCORE COLON PERCENT>;
             ignore-numbers;
             ignore-modifiers;
         };
@@ -540,7 +540,7 @@
             bindings = <
         &mkp RCLK       &msc SCRL_DOWN  &msc SCRL_UP  &mkp LCLK        &mkp MB3          &kp PRINTSCREEN  &kp HOME        &kp DEL       &kp END        &kp INSERT
         &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT  &kp BSPC          &kp BSPC         &kp LEFT_ARROW  &kp UP_ARROW  &kp DOWN       &kp RIGHT
-&trans  &sk LEFT_SHIFT  &kp LEFT_ALT    &kp LCTRL     &kp LGUI         &kp SCROLLLOCK    &kp F11          &kp RGUI        &kp RCTRL     &kp RIGHT_ALT  &sk RIGHT_SHIFT  &trans
+&trans  &kp LEFT_SHIFT  &kp LEFT_ALT    &kp LCTRL     &kp LGUI         &kp SCROLLLOCK    &kp F11          &kp RGUI        &kp RCTRL     &kp RIGHT_ALT  &kp RIGHT_SHIFT  &trans
                                         &trans        &trans           &trans            &trans           &mo 18          &trans
             >;
         };
@@ -549,7 +549,7 @@
             label = "SYM";
             bindings = <
         &kp GRAVE          &kp AT_SIGN        &kp HASH         &kp EXCLAMATION       &kp TILDE         &kp AMPERSAND  &kp QUESTION      &kp FSLH        &kp DOLLAR  &kp CARET
-        &kp PERCENT        &kp LEFT_BRACKET   &kp LEFT_BRACE   &kp LEFT_PARENTHESIS  &kp UNDERSCORE    &kp EQUAL      &kp ASTERISK      &adaptive_rpar  &kp PLUS    &kp MINUS
+        &kp PERCENT        &kp LEFT_BRACKET   &kp LEFT_BRACE   &kp LEFT_PARENTHESIS  &kp UNDERSCORE    &kp EQUAL      &kp ASTERISK      &adaptive_rpar  &kp KP_PLUS  &kp MINUS
 &trans  &kp DOUBLE_QUOTES  &kp RIGHT_BRACKET  &kp RIGHT_BRACE  &kp LGUI              &none             &kp LESS_THAN  &kp GREATER_THAN  &kp BSLH        &kp COLON   &kp RGUI   &kp PIPE
                                               &trans           &trans                &trans            &trans         &trans            &trans
             >;
@@ -560,7 +560,7 @@
             bindings = <
                     &trans       &trans     &trans  &trans        &trans      &kp COMMA  &kp N7  &kp N8  &kp N9  &kp UNDERSCORE
                     &trans       &trans     &trans  &kp ASTERISK  &trans      &kp MINUS  &kp N4  &kp N5  &kp N6  &kp COLON
-            &trans  &kp PERCENT  &kp EQUAL  &trans  &trans        &kp PLUS    &kp DOT    &kp N1  &kp N2  &kp N3  &kp FSLH        &trans
+            &trans  &kp PERCENT  &kp EQUAL  &trans  &trans        &kp KP_PLUS  &kp DOT    &kp N1  &kp N2  &kp N3  &kp FSLH        &trans
                                             &trans  &trans        &trans      &trans     &kp N0  &trans
             >;
         };
