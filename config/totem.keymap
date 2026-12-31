@@ -85,7 +85,7 @@
             key-positions = <2 3 1>;
             timeout-ms = <40>;
             require-prior-idle-ms = <200>;
-            layers = <2 0 3 4 6 1 5>;
+            layers = <2 3 4 6 1 5>;
         };
 
         Option_2 {
@@ -604,7 +604,7 @@
             label = "OPT";
             bindings = <
          &tog 5       &tog 4       &tog 3          &tog 2             &to 0                   &to 0          &tog 2             &tog 3        &tog 4       &tog 5
-         &tog 6       &none        &bapp           &kp C_VOLUME_UP    &kp C_BRIGHTNESS_INC    &kp C_BRI_UP   &kp C_VOLUME_UP    &bapp         &none        &tog 6
+         &tog 6       &mo 15       &bapp           &kp C_VOLUME_UP    &kp C_BRIGHTNESS_INC    &kp C_BRI_UP   &kp C_VOLUME_UP    &bapp         &mo 15       &tog 6
 &tog 19  &none        &kp C_SLEEP  &tog 1          &kp C_VOLUME_DOWN  &kp C_BRIGHTNESS_DEC    &kp C_BRI_DEC  &kp C_VOLUME_DOWN  &tog 1        &kp C_SLEEP  &none        &tog 19
                                    &kp C_PREVIOUS  &kp C_PLAY_PAUSE   &kp C_NEXT              &out OUT_BLE   &kp C_MUTE         &out OUT_USB
             >;
